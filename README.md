@@ -1,29 +1,46 @@
-# 🧠 Kaggle Nemotron Model Reasoning
+# 🚀 ZeroSkill Earn AI
 
 ## 📌 Overview
 
-This repository contains my solution for the NVIDIA Nemotron Model Reasoning Kaggle competition.
+ZeroSkill Earn AI is a prototype built for the **Gemma 4 Good Hackathon**. The project helps low-skilled and unemployed individuals discover practical earning opportunities through a simple AI-assisted interface.
 
-The goal of this project is to build an AI model capable of solving complex reasoning tasks using modern Large Language Models (LLMs) and efficient fine-tuning techniques.
-
----
-
-## 🎯 Competition
-
-- Competition: NVIDIA Nemotron Model Reasoning Challenge
-- Platform: Kaggle
-- Domain: Large Language Models (LLMs)
-- Focus: Reasoning and AI
+The prototype focuses on providing accessible career guidance with a lightweight rule-based system.
 
 ---
 
-## 🚀 Technologies Used
+## 🎯 Hackathon
+
+- Event: Gemma 4 Good Hackathon
+- Theme: Social Impact with AI
+- Ecosystem: Gemma 4
+- Project: ZeroSkill Earn AI
+
+---
+
+## 💡 Problem Statement
+
+Many people want to earn online but don't know where to start. They often encounter scams, lack guidance, or are unsure which skills to learn.
+
+---
+
+## ✅ Solution
+
+The application:
+
+- Accepts user input about skills and interests.
+- Suggests suitable earning opportunities.
+- Provides step-by-step guidance.
+- Estimates potential earnings.
+- Warns users about common online scams.
+- Supports both English and Hinglish.
+
+---
+
+## 🛠️ Tech Stack
 
 - Python
-- TensorFlow / Keras
-- NumPy
-- Pandas
-- Kaggle Notebook
+- Streamlit
+- Gemma 4 Ecosystem (Prototype)
 
 ---
 
@@ -37,32 +54,36 @@ The goal of this project is to build an AI model capable of solving complex reas
 
 ---
 
-## ⚙️ How to Run
+## ▶️ Run the Project
 
 ```bash
-git clone https://github.com/kumarvivek-2001/kaggle-nemotron-model-reasoning.git
+git clone https://github.com/kumarvivek-2001/zeroskill-earn-ai.git
 
-cd kaggle-nemotron-model-reasoning
+cd zeroskill-earn-ai
 
-python app.py
+pip install -r requirements.txt
+
+streamlit run app.py
 ```
 
 ---
 
-## 📈 Current Status
+## 🚧 Project Status
 
-- Repository under active development.
-- More notebooks, experiments, and documentation will be added.
+Prototype developed for the Gemma 4 Good Hackathon.
+
+Future versions will integrate real LLM inference, multilingual support, and personalized recommendations.
 
 ---
 
-## 🎯 Future Improvements
+## 🔮 Future Improvements
 
-- Improve reasoning accuracy
-- Optimize inference speed
-- Better prompt engineering
-- Model fine-tuning
-- Experiment tracking
+- Real Gemma model integration
+- AI-powered personalized career guidance
+- Resume generation
+- Government scheme recommendations
+- Skill-learning roadmap
+- Job platform integration
 
 ---
 
@@ -73,7 +94,3 @@ python app.py
 - GitHub: https://github.com/kumarvivek-2001
 - Kaggle: https://www.kaggle.com/vivek131
 - LinkedIn: https://www.linkedin.com/in/vivek-kumar-2085ab321
-
----
-
-⭐ If you find this repository useful, consider giving it a star.
